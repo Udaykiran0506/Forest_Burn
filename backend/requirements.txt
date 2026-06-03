@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+torch
+torchvision
+numpy
+opencv-python-headless
+pillow
+scipy
+timm
+python-multipart
+rasterio
+matplotlib
+pyproj
+reportlab

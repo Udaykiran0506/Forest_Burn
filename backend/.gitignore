@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+
+uploads/
+outputs/
+reports/
+
+.env
+
+*.tif
+*.png
+*.jpg
